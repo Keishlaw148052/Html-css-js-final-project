@@ -44,8 +44,8 @@ The website combines educational content with interactive activities, allowing c
 
 ```text
 Bible Stories 4 Kids/
-├── final-project-draft.html
-├── final-project-draft.css
+├── index.html
+├── index.css
 ├── stories.html
 ├── stories.css
 ├── stories.js
@@ -66,7 +66,7 @@ Bible Stories 4 Kids/
 
 1. Clone or download the repository.
 2. Open the project folder.
-3. Open `final-project-draft.html` in your web browser.
+3. Open `index.html` in your web browser.
 4. Navigate through the website and explore its features.
 
 No installation or build process is required for the static website.
